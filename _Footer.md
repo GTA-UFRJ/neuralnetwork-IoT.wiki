@@ -30,7 +30,7 @@ A ferramenta possui 2 modos de execução: treinamento e avaliação de modelos,
 
 Para realizar o treinamento de modelos de classificação, execute no diretório da ferramenta:
 
-`sudo python3 old_tool.py > tuning_train_records.txt`
+`python3 old_tool.py > tuning_train_records.txt`
 
 O treinamento gera 3 arquivos no diretório da ferramenta: "model_tmp.pth", "tuning_train_records.txt" e "tuning_test_records.txt". "model_tmp.pth" é o melhor modelo obtido dada a grade de hiperparâmetros utilizada, "tuning_train_records.txt" são as métricas obtidas durante o treinamento dos modelos, e "tuning_test_records" são as métricas obtidas durante os testes dos modelos.
 
