@@ -66,11 +66,17 @@ Por fim, baixe os conjuntos de dados já processados utilizados para o treinamen
 
 `wget https://gta.ufrj.br/~chagas/UNSW_2018_IoT_Botnet_Full5pc_Test.csv`
 
+`cd ..`
+
 Opcionalmente, os conjuntos abaixo estão disponíveis para testar o treinamento de modelos em ambientes com recursos de hardware limitados:
+
+`cd dataset`
 
 `wget https://gta.ufrj.br/~chagas/UNSW_2018_IoT_Botnet_Full5pc_Train_Small.csv`
 
 `wget https://gta.ufrj.br/~chagas/UNSW_2018_IoT_Botnet_Full5pc_Test_Small.csv`
+
+`cd ..`
 
 # Execução da ferramenta
 
