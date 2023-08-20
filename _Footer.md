@@ -60,6 +60,8 @@ Instale da versão mais recente do servidor do Open Argus:
 
 Por fim, baixe os conjuntos de dados já processados utilizados para o treinamento dos modelos:
 
+`cd dataset`
+
 `wget https://gta.ufrj.br/~chagas/UNSW_2018_IoT_Botnet_Full5pc_Train.csv`
 
 `wget https://gta.ufrj.br/~chagas/UNSW_2018_IoT_Botnet_Full5pc_Test.csv`
