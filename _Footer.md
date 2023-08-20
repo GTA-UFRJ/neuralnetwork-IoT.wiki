@@ -14,7 +14,7 @@ Primeiramente instale os programas necessários para a execução da ferramenta:
 
 `pip3 install watchdog torch pandas scikit-learn numpy ray[tune] pyarrow fsspec`
 
-A seguir, baixe o código da ferramenta disponível no Github e adicione as permissões necessárias para a execução da ferramenta::
+A seguir, baixe o código da ferramenta disponível no Github e adicione as permissões necessárias para a execução da ferramenta:
 
 `git clone https://github.com/GTA-UFRJ/neuralnetwork-IoT`
 
