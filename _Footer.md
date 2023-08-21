@@ -26,7 +26,7 @@ Por fim, execute o instalador:
 
 O instalador baixa datasets reduzidos para permitir testar rapidamente a capacidade da ferramenta na criação de modelos. Para baixar os datasets utilizados na criação dos modelos presentes no diretório "models", basta realizar os comandos abaixo; para realizar o treinamento com estes datasets, é necessário alterar os valores de "train_dataset_name" e "test_dataset_name" no arquivo de configurações.
 
-`cd dataset`
+`cd dataset/`
 
 `wget https://gta.ufrj.br/~chagas/UNSW_2018_IoT_Botnet_Full5pc_Train.csv`
 
