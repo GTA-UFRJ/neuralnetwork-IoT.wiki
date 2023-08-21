@@ -4,17 +4,15 @@ Este guia descreve a instalação da ferramenta DL-SAFE para um computador com s
 
 `sudo su`
 
-Primeiramente instale os programas necessários para a execução da ferramenta:
+Primeiramente, instale o programa necessário para realizar o download da ferramenta:
 
 `apt update`
 
 `apt upgrade`
 
-`apt install python3-pip git flex bison argus-server libpcap-dev -y`
+`apt install git -y`
 
-`pip3 install watchdog torch pandas scikit-learn numpy ray[tune] pyarrow fsspec`
-
-A seguir, baixe o código disponível no Github e adicione as permissões necessárias para a execução da ferramenta:
+A seguir, baixe o código disponível no Github e adicione as permissões necessárias para a execução do instalador:
 
 `cd ~`
 
@@ -22,61 +20,19 @@ A seguir, baixe o código disponível no Github e adicione as permissões necess
 
 `cd neuralnetwork-IoT/`
 
-`chmod +x processing.sh`
+`chmod +x install.sh`
 
-Instale da versão mais recente do cliente do Open Argus:
+Por fim, execute o instalador:
 
-`wget https://github.com/openargus/clients/archive/refs/tags/v3.0.8.4.zip`
+`./install.sh`
 
-`unzip v3.0.8.4.zip`
-
-`cd clients-3.0.8.4`
-
-`./configure`
-
-`make install`
-
-`cd ..`
-
-`rm v3.0.8.4.zip`
-
-`rm -r clients-3.0.8.4`
-
-Instale da versão mais recente do servidor do Open Argus:
-
-`wget https://github.com/openargus/argus/archive/refs/heads/master-dev.zip`
-
-`unzip master-dev.zip`
-
-`cd argus-master-dev`
-
-`./configure`
-
-`make install`
-
-`cd ..`
-
-`rm master-dev.zip`
-
-`rm -r argus-master-dev`
-
-Por fim, baixe os conjuntos de dados já processados utilizados para o treinamento dos modelos:
+O instalador baixa datasets reduzidos para permitir testar rapidamente a capacidade da ferramenta na criação de modelos. Para baixar os datasets utilizados na criação dos modelos presentes no diretório "models", basta realizar os comandos abaixo; para realizar o treinamento com estes datasets, é necessário alterar os valores de "train_dataset_name" e "test_dataset_name" no arquivo de configurações.
 
 `cd dataset`
 
 `wget https://gta.ufrj.br/~chagas/UNSW_2018_IoT_Botnet_Full5pc_Train.csv`
 
 `wget https://gta.ufrj.br/~chagas/UNSW_2018_IoT_Botnet_Full5pc_Test.csv`
-
-`cd ..`
-
-Opcionalmente, os conjuntos abaixo estão disponíveis para testar o treinamento de modelos em ambientes com recursos de hardware limitados:
-
-`cd dataset`
-
-`wget https://gta.ufrj.br/~chagas/UNSW_2018_IoT_Botnet_Full5pc_Train_Small.csv`
-
-`wget https://gta.ufrj.br/~chagas/UNSW_2018_IoT_Botnet_Full5pc_Test_Small.csv`
 
 `cd ..`
 
