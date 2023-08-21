@@ -6,9 +6,7 @@ Este guia descreve a instalação da ferramenta DL-SAFE para um computador com s
 
 Primeiramente, instale o programa necessário para realizar o download da ferramenta:
 
-`apt update`
-
-`apt upgrade`
+`apt update -y && apt upgrade`
 
 `apt install git -y`
 
