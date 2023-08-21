@@ -112,8 +112,6 @@ O arquivo "config.txt" contém as configurações utilizadas durante a execuçã
 
 * architecture: Arquitetura de rede neural selecionada para realizar a classificação. As arquiteturas disponíveis são: MLP1, MLP2, RNN1, RNN2, RNND, LSTM1, LSTMD e BLSTM1. Valor padrão: RNN1
 
-## dataset_folder: 
-
 # Execução da ferramenta
 
 A ferramenta possui 2 modos de execução: treinamento e avaliação de modelos, e classificação em tempo real. Todos os comandos devem ser executados como root; para executar comandos como root, execute o comando abaixo e insira a senha solicitada:
