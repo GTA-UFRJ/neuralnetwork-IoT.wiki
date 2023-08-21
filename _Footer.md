@@ -4,7 +4,7 @@ Este guia descreve a instalação da ferramenta DL-SAFE para um computador com s
 
 `sudo su`
 
-Primeiramente, instale o programa necessário para realizar o download da ferramenta:
+Primeiramente, instale o programa necessário para clonar a ferramenta:
 
 `apt update -y && apt upgrade -y`
 
